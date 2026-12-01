@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10110f">
+  <meta name="description" content="Tahmid Istiak — Photographer, student and aspiring barrister from Rajshahi, Bangladesh.">
+  <title>Tahmid Istiak — Photographer & Student</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#10110f;--panel:#191a17;--text:#f2f0e9;--muted:#a4a49a;--accent:#d7b879;--line:#30312c}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,90%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:#10110fe8;backdrop-filter:blur(14px);border-bottom:1px solid #ffffff12}
+    nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font-family:"Playfair Display",serif;font-size:23px;letter-spacing:.4px}.brand span{color:var(--accent)}
+    .navlinks{display:flex;gap:28px;color:#c5c4bc;font-size:13px}.navlinks a:hover{color:var(--accent)}
+    .menu{display:none;background:none;border:1px solid var(--line);color:white;padding:8px 12px;border-radius:8px}
+    .hero{min-height:680px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:55px;padding:85px 0 100px}
+    .eyebrow{color:var(--accent);font-size:11px;letter-spacing:3px;text-transform:uppercase;font-weight:700}
+    h1{font:600 clamp(54px,7vw,88px)/1.03 "Playfair Display",serif;margin:22px 0}
+    h1 em{font-style:normal;color:var(--accent)}.lead{max-width:550px;color:#b9b9af;font-size:16px}
+    .actions{display:flex;gap:14px;margin-top:32px;flex-wrap:wrap}.btn{padding:13px 21px;border-radius:3px;font-size:13px;font-weight:700;letter-spacing:.3px;border:1px solid var(--accent);transition:.2s}
+    .btn.primary{background:var(--accent);color:#171711}.btn:hover{transform:translateY(-3px)}
+    .hero-art{height:480px;position:relative;border:1px solid #ffffff22;background:linear-gradient(145deg,#37372e,#161714 55%,#27251f);overflow:hidden}
+    .hero-art:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#10110f 0%,transparent 55%),url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1100&q=85") center/cover;opacity:.78}
+    .hero-art:after{content:"TI";position:absolute;right:22px;bottom:10px;font:700 100px "Playfair Display",serif;color:#ffffff18}
+    .photo-label{position:absolute;bottom:25px;left:25px;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#e7dfcd}
+    section{padding:90px 0;border-top:1px solid #ffffff10}.section-head{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:38px}
+    h2{font:600 clamp(34px,4vw,48px) "Playfair Display",serif;margin:8px 0 0}.section-note{color:var(--muted);font-size:13px;max-width:360px}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px}.about-copy{color:#bdbdb3;font-size:15px}.quote{font:500 25px/1.45 "Playfair Display",serif;color:var(--text);border-left:2px solid var(--accent);padding-left:22px;margin:0 0 28px}
+    .facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}.fact{background:var(--panel);padding:18px;border:1px solid #ffffff0b}.fact small{display:block;color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:1.5px}.fact strong{display:block;margin-top:5px;font-size:14px;font-weight:600}
+    .gallery{display:grid;grid-template-columns:1.15fr .85fr .85fr;grid-template-rows:230px 230px;gap:14px}
+    .shot{position:relative;overflow:hidden;background:#262720}.shot:first-child{grid-row:span 2}
+    .shot img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.72);transition:transform .6s,filter .6s}.shot:hover img{transform:scale(1.06);filter:saturate(1)}
+    .shot span{position:absolute;bottom:15px;left:16px;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;text-shadow:0 2px 8px #000}
+    .education-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.edu{background:var(--panel);padding:26px;border:1px solid #ffffff10}.edu .year{color:var(--accent);font-size:11px;letter-spacing:2px}.edu h3{font:500 22px "Playfair Display",serif;margin:12px 0 5px}.edu p{margin:0;color:var(--muted);font-size:13px}
+    .skill-row{display:flex;flex-wrap:wrap;gap:10px}.skill{border:1px solid #49483d;color:#dedbd0;padding:10px 16px;font-size:12px}
+    .contact{background:var(--panel);padding:40px;display:grid;grid-template-columns:1fr 1fr;gap:25px;border:1px solid #ffffff12}.contact p{color:var(--muted);font-size:14px}.contact-links{display:flex;flex-direction:column;gap:13px;justify-content:center}.contact-links a{color:var(--accent);font-size:14px;overflow-wrap:anywhere}
+    footer{padding:25px 0;color:#85857c;font-size:11px;display:flex;justify-content:space-between;gap:15px}
+    @media(max-width:760px){.navlinks{display:none;position:absolute;top:76px;left:0;right:0;background:#151612;padding:22px 5%;flex-direction:column;gap:18px;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.menu{display:block}.hero{grid-template-columns:1fr;padding:65px 0 75px;gap:35px;min-height:auto}.hero-art{height:350px}.about-grid,.contact{grid-template-columns:1fr;gap:30px}.gallery{grid-template-columns:1fr 1fr;grid-template-rows:230px 180px 180px}.shot:first-child{grid-row:span 2}.shot:last-child{grid-column:span 2}.section-head{align-items:start;flex-direction:column}.education-grid{grid-template-columns:1fr}footer{flex-direction:column}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#home">Tahmid<span>.</span></a>
+      <button class="menu" aria-label="Toggle navigation" onclick="document.querySelector('.navlinks').classList.toggle('open')">Menu</button>
+      <div class="navlinks">
+        <a href="#about">About</a><a href="#gallery">Photography</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="wrap hero" id="home">
+    <div>
+      <div class="eyebrow">Photographer · Student · Rajshahi, Bangladesh</div>
+      <h1>Seeing the world<br>through a <em>different</em><br>lens.</h1>
+      <p class="lead">I'm Tahmid Istiak — a student, photographer, and future barrister. I do what I want, explore what interests me, and let the work speak for itself.</p>
+      <div class="actions"><a class="btn primary" href="#gallery">Explore my work</a><a class="btn" href="#contact">Get in touch</a></div>
+    </div>
+    <div class="hero-art" role="img" aria-label="Atmospheric landscape photograph">
+      <div class="photo-label">Frames · Stories · Perspectives</div>
+    </div>
+  </div>
+
+  <section id="about"><div class="wrap">
+    <div class="section-head"><div><div class="eyebrow">A little introduction</div><h2>About me</h2></div><p class="section-note">A student by routine, a photographer by passion, and an aspiring barrister by ambition.</p></div>
+    <div class="about-grid">
+      <div><p class="quote">“There’s nothing to say about me. I do whatever I want.”</p><p class="about-copy">I'm currently in Class 11 at Rajshahi Cantonment Public School and College, studying in the Science group. Outside the classroom, photography gives me a way to notice details, capture moments, and tell stories without saying too much.</p></div>
+      <div class="facts">
+        <div class="fact"><small>Based in</small><strong>Rajshahi, Bangladesh</strong></div>
+        <div class="fact"><small>Current class</small><strong>Class 11 · Science</strong></div>
+        <div class="fact"><small>Career ambition</small><strong>Barrister</strong></div>
+        <div class="fact"><small>HSC target</small><strong>2028</strong></div>
+      </div>
+    </div>
+  </div></section>
+
+  <section id="gallery"><div class="wrap">
+    <div class="section-head"><div><div class="eyebrow">Through my lens</div><h2>Photography</h2></div><p class="section-note">A visual space for moments, places, light, and little details. Replace these sample photographs with Tahmid’s own work.</p></div>
+    <div class="gallery">
+      <div class="shot"><img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1000&q=85" alt="Mountain landscape at sunset"><span>Landscapes</span></div>
+      <div class="shot"><img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=800&q=85" alt="Golden sunrise over a field"><span>Golden hour</span></div>
+      <div class="shot"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=85" alt="A scenic natural landscape"><span>Outdoors</span></div>
+      <div class="shot"><img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=800&q=85" alt="Ocean waves"><span>Still moments</span></div>
+      <div class="shot"><img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=85" alt="Sunlight through a forest"><span>Nature</span></div>
+    </div>
+  </div></section>
+
+  <section id="education"><div class="wrap">
+    <div class="section-head"><div><div class="eyebrow">Academic journey</div><h2>Education</h2></div></div>
+    <div class="education-grid">
+      <article class="edu"><div class="year">CURRENT · HSC 2028</div><h3>Rajshahi Cantonment Public School and College</h3><p>Class 11 · Science Group</p></article>
+      <article class="edu"><div class="year">COMPLETED · SSC</div><h3>RCS Academic School</h3><p>Rajshahi · GPA 5.00</p></article>
+    </div>
+  </div></section>
+
+  <section id="skills"><div class="wrap">
+    <div class="section-head"><div><div class="eyebrow">What I work with</div><h2>Technical skill</h2></div><p class="section-note">A starting point for a growing skill set.</p></div>
+    <div class="skill-row"><span class="skill">HTML</span></div>
+  </div></section>
+
+  <section id="contact"><div class="wrap">
+    <div class="section-head"><div><div class="eyebrow">Let's connect</div><h2>Get in touch</h2></div></div>
+    <div class="contact">
+      <div><h3 style="font:500 26px 'Playfair Display',serif;margin:0">Have a project or just want to say hello?</h3><p>For photography enquiries, collaborations, or a conversation, feel free to reach out.</p></div>
+      <div class="contact-links">
+        <a href="mailto:callmeasta66@gmail.com">callmeasta66@gmail.com</a>
+        <a href="tel:+8801774709360">+880 1774-709360</a>
+        <span style="color:#a4a49a;font-size:13px">Rajshahi, Bangladesh</span>
+      </div>
+    </div>
+  </div></section>
+</main>
+<footer class="wrap"><span>© <span id="year"></span> Tahmid Istiak. All rights reserved.</span><span>Designed with intention · Rajshahi, Bangladesh</span></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('.navlinks a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.navlinks').classList.remove('open')));</script>
+</body>
+</html>
